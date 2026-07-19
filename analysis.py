@@ -1,5 +1,5 @@
 from data_extract import Data
-from distribution_viz import save_distribution_report
+from visualise import save_distribution_report
 from output_logger import create_output_dir
 
 def main():
